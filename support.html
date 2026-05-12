@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TippleTally — Support</title>
+    <meta
+      name="description"
+      content="TippleTally support — frequently asked questions, contact email, and app info."
+    />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="site-header__brand" href="/">
+          <img src="assets/icon.png" alt="TippleTally app icon" />
+          <span>TippleTally</span>
+        </a>
+        <nav class="site-header__nav" aria-label="Primary">
+          <a href="index.html#features">Features</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="support.html" aria-current="page">Support</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <article class="reader">
+        <h1>Support</h1>
+        <p>
+          Need a hand with TippleTally? Most answers live in the FAQ below.
+          If you can't find what you're looking for, the contact card at the
+          bottom of this page gets straight to us.
+        </p>
+
+        <h2>Frequently asked questions</h2>
+        <div class="accordion">
+          <details class="accordion__item">
+            <summary>How do I log a drink?</summary>
+            <p>
+              Tap a favourite on the Home tab to log it instantly with a
+              single tap. To log something different, tap the
+              <strong>+</strong> button to pick a drink type and adjust the
+              size before saving.
+            </p>
+          </details>
+
+          <details class="accordion__item">
+            <summary>Can I export my data?</summary>
+            <p>
+              A full data export isn't built in yet. You can share the
+              weekly summary card from the Stats tab, and a JSON export is
+              on the roadmap — email us if it's urgent and we'll prioritise
+              it.
+            </p>
+          </details>
+
+          <details class="accordion__item">
+            <summary>How do I edit a past entry?</summary>
+            <p>
+              Open the Stats tab and tap the day you want to change.
+              Swipe left on any entry to delete it, or tap an entry to edit
+              the drink, size, or time.
+            </p>
+          </details>
+
+          <details class="accordion__item">
+            <summary>Where's my data stored? Will iCloud sync arrive?</summary>
+            <p>
+              Everything is stored locally on your iPhone using Apple's
+              SwiftData framework — nothing is uploaded to a server. iCloud
+              sync isn't available today but is being explored for a future
+              release.
+            </p>
+          </details>
+
+          <details class="accordion__item">
+            <summary>How do I reset everything?</summary>
+            <p>
+              Open <strong>Settings → Reset all data</strong> inside the
+              app and confirm. This permanently deletes every drink log,
+              custom drink, and target on the device — there's no undo, so
+              export anything you want to keep first.
+            </p>
+          </details>
+        </div>
+
+        <h2>Contact</h2>
+        <aside class="contact-card" aria-label="Contact support">
+          <p class="contact-card__lead">
+            Email us at
+            <a href="mailto:support@tippletally.app">support@tippletally.app</a>.
+          </p>
+          <p class="contact-card__meta">
+            We answer within a couple of days.
+          </p>
+        </aside>
+
+        <h2>App info</h2>
+        <ul class="app-info">
+          <li><strong>Version:</strong> 1.0</li>
+          <li><strong>Requires:</strong> iOS 17+</li>
+          <li>
+            <strong>Bundle ID:</strong>
+            <code>com.tippletally.TippleTally</code>
+          </li>
+        </ul>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          © 2026 TippleTally ·
+          <a href="privacy.html">Privacy</a> ·
+          <a href="support.html">Support</a> ·
+          Icon by TippleTally
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
