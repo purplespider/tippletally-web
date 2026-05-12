@@ -3,13 +3,222 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>TippleTally</title>
+    <title>TippleTally — Know your week.</title>
+    <meta
+      name="description"
+      content="TippleTally is a private, on-device alcohol tracker for iPhone. Log drinks in a tap and see your week against UK NHS unit guidance."
+    />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="site-header__brand" href="/">
+          <img src="assets/icon.png" alt="TippleTally app icon" />
+          <span>TippleTally</span>
+        </a>
+        <nav class="site-header__nav" aria-label="Primary">
+          <a href="#features">Features</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="support.html">Support</a>
+        </nav>
+      </div>
+    </header>
+
     <main>
-      <h1>TippleTally</h1>
+      <!-- Hero ----------------------------------------------------------- -->
+      <section class="hero">
+        <div class="container">
+          <h1>Know your week.</h1>
+          <p class="hero__tagline">
+            A private, on-device alcohol tracker for iPhone. Log a drink in a
+            tap and see your week against UK NHS unit guidance.
+          </p>
+          <a class="appstore-badge" href="#" aria-label="Download on the App Store (coming soon)">
+            <span class="appstore-badge__small">Coming soon on the</span>
+            <span class="appstore-badge__big">App&nbsp;Store</span>
+          </a>
+          <small class="hero__meta">Designed for iPhone · iOS 17 +</small>
+
+          <div class="hero__stage">
+            <img
+              src="assets/screenshots/01-home.png"
+              alt="TippleTally Home tab showing this week's units against the weekly target and Quick Add tiles for favourite drinks."
+              width="1392"
+              height="2940"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Features ------------------------------------------------------- -->
+      <section id="features">
+        <div class="container">
+          <h2 class="center">Built for the way you drink</h2>
+          <p class="muted center" style="max-width: 36rem; margin: 0 auto var(--space-xl);">
+            Six small features that add up to a clearer picture of your week.
+          </p>
+
+          <div class="feature-grid">
+            <article class="card">
+              <span class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 3h14l-2 9a5 5 0 0 1-10 0L5 3z" />
+                  <path d="M12 17v4" />
+                  <path d="M8 21h8" />
+                </svg>
+              </span>
+              <h3 class="card__title">One-tap logging</h3>
+              <p class="card__body">
+                Quick Add tiles for your usual drinks. Log a pint, a glass, a
+                measure in a single tap.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" />
+                </svg>
+              </span>
+              <h3 class="card__title">Weekly hero</h3>
+              <p class="card__body">
+                A live tally of this week's units, your target, and how many
+                days you have left to land it.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 20V10" />
+                  <path d="M10 20V4" />
+                  <path d="M16 20v-7" />
+                  <path d="M3 20h18" />
+                </svg>
+              </span>
+              <h3 class="card__title">Stats at a glance</h3>
+              <p class="card__body">
+                Five weeks of bars so heavy weeks, light weeks, and dry days
+                are obvious without scrolling.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l3 4h-2v6a3 3 0 0 1-6 0V7H5l3-4z" />
+                  <path d="M5 21h14" />
+                </svg>
+              </span>
+              <h3 class="card__title">Custom drinks</h3>
+              <p class="card__body">
+                Build your own with ABV and serving size, or tweak the
+                presets. Units calculate automatically.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="5" width="18" height="16" rx="2" />
+                  <path d="M16 3v4" />
+                  <path d="M8 3v4" />
+                  <path d="M3 11h18" />
+                  <path d="M9 16l2 2 4-4" />
+                </svg>
+              </span>
+              <h3 class="card__title">Dry-day streaks</h3>
+              <p class="card__body">
+                Set a weekly target for drink-free days and watch the run
+                build. Quiet, no pop-ups.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="11" width="14" height="10" rx="2" />
+                  <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+                </svg>
+              </span>
+              <h3 class="card__title">Yours, on your phone</h3>
+              <p class="card__body">
+                Everything stays on-device. No account, no cloud, no tracking
+                — just your own log.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -------------------------------------------------------- -->
+      <section>
+        <div class="container">
+          <h2 class="center">See it in action</h2>
+
+          <div class="gallery">
+            <figure class="gallery__item">
+              <img
+                src="assets/screenshots/02-stats.png"
+                alt="TippleTally Stats tab showing weekly unit bars across five weeks with a red over-target week and a current week in progress."
+                width="1392"
+                height="2940"
+              />
+              <figcaption class="gallery__caption">
+                Spot heavy weeks before they pile up.
+              </figcaption>
+            </figure>
+
+            <figure class="gallery__item">
+              <img
+                src="assets/screenshots/03-settings.png"
+                alt="TippleTally Settings tab with weekly unit target, dry-day target, tracking start date, and presets."
+                width="1392"
+                height="2940"
+              />
+              <figcaption class="gallery__caption">
+                Tune targets, presets, and tracking start.
+              </figcaption>
+            </figure>
+
+            <figure class="gallery__item">
+              <img
+                src="assets/screenshots/04-week-share-card.png"
+                alt="TippleTally Week Share Card — a square summary of last week's units, dry days, and target, ready to share."
+                width="3600"
+                height="3300"
+              />
+              <figcaption class="gallery__caption">
+                Share a clean weekly recap, no screenshots required.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- App Review reassurance ---------------------------------------- -->
+      <section class="reassurance">
+        <div class="container">
+          <blockquote>
+            "Not a health-care device. Makes no medical claims. References UK
+            NHS guidance only."
+          </blockquote>
+        </div>
+      </section>
     </main>
-    <script src="script.js"></script>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          © 2026 TippleTally ·
+          <a href="privacy.html">Privacy</a> ·
+          <a href="support.html">Support</a> ·
+          Icon by TippleTally
+        </p>
+      </div>
+    </footer>
   </body>
 </html>
