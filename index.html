@@ -30,7 +30,7 @@
       <!-- Hero ----------------------------------------------------------- -->
       <section class="hero">
         <div class="container">
-          <h1>Know your week.</h1>
+          <h1>Units, made visible.</h1>
           <p class="hero__tagline">
             A private, on-device alcohol tracker for iPhone. Log a drink in a
             tap and see your week against UK NHS unit guidance.
@@ -41,10 +41,27 @@
           </a>
           <small class="hero__meta">Designed for iPhone · iOS 17 +</small>
 
-          <div class="hero__stage">
+          <div class="hero__stage hero__stage--slideshow">
             <img
+              class="hero__slide"
               src="assets/screenshots/01-home.png"
               alt="TippleTally Home tab showing this week's units against the weekly target and Quick Add tiles for favourite drinks."
+              width="1392"
+              height="2940"
+            />
+            <img
+              class="hero__slide"
+              src="assets/screenshots/05-add-drink.png"
+              alt=""
+              aria-hidden="true"
+              width="1392"
+              height="2940"
+            />
+            <img
+              class="hero__slide"
+              src="assets/screenshots/02-stats.png"
+              alt=""
+              aria-hidden="true"
               width="1392"
               height="2940"
             />
@@ -162,8 +179,20 @@
           <div class="gallery">
             <figure class="gallery__item">
               <img
+                src="assets/screenshots/05-add-drink.png"
+                alt="TippleTally Log a Drink sheet with Quick Add tiles for Pint, IPA pint, Cider pint, Medium wine, Large wine and Prosecco flute, each showing ABV and unit count."
+                width="1392"
+                height="2940"
+              />
+              <figcaption class="gallery__caption">
+                Tap a tile — done. No menus, no measuring.
+              </figcaption>
+            </figure>
+
+            <figure class="gallery__item">
+              <img
                 src="assets/screenshots/02-stats.png"
-                alt="TippleTally Stats tab showing weekly unit bars across five weeks with a red over-target week and a current week in progress."
+                alt="TippleTally Stats tab showing weekly unit bars with an over-target week peaking at 25.5 units, a Heaviest Day breakdown, and a top-drinks list."
                 width="1392"
                 height="2940"
               />
@@ -184,7 +213,7 @@
               </figcaption>
             </figure>
 
-            <figure class="gallery__item">
+            <figure class="gallery__item gallery__item--card">
               <img
                 src="assets/screenshots/04-week-share-card.png"
                 alt="TippleTally Week Share Card — a square summary of last week's units, dry days, and target, ready to share."

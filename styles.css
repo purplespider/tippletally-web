@@ -4,10 +4,10 @@
    ========================================================================= */
 
 /* -------------------------------------------------------------------------
-   1. Design tokens (light defaults — dark override at the bottom of the file)
+   1. Design tokens
    ------------------------------------------------------------------------- */
 :root {
-  /* Colour — 10 tokens, paired light/dark with the app's Theme.Palette. */
+  /* Colour — 10 tokens from the app's Theme.Palette (light mode). */
   --ink:            #1b2330;
   --ink-secondary:  #5c6675;
   --accent:         #cf8c40;
@@ -130,7 +130,7 @@ section { padding: var(--space-xxl) 0; }
 .site-header__brand img { width: 32px; height: 32px; border-radius: 7px; }
 .site-header__nav {
   display: flex;
-  gap: var(--space-lg);
+  gap: var(--space-xl);
   font-size: 0.95rem;
 }
 .site-header__nav a { color: var(--ink-secondary); }
@@ -187,6 +187,39 @@ section { padding: var(--space-xxl) 0; }
 .hero__stage img {
   width: 100%;
   filter: drop-shadow(var(--shadow-device));
+}
+
+/* Hero slideshow — three stacked screenshots crossfading on a loop.
+   The first .hero__slide stays in normal flow to define stage height;
+   siblings overlay it absolutely. Each slide's keyframe starts hidden,
+   fades in for its assigned 4s window, then fades out — animation-delay
+   staggers the slides 5s apart and fill-mode: backwards keeps them
+   invisible during the pre-delay period so only one is on-screen at a
+   time (with a 1s crossfade between slides). */
+.hero__stage--slideshow { position: relative; }
+.hero__stage--slideshow .hero__slide {
+  animation: hero-fade 15s infinite;
+  animation-fill-mode: backwards;
+}
+.hero__stage--slideshow .hero__slide:nth-child(2),
+.hero__stage--slideshow .hero__slide:nth-child(3) {
+  position: absolute;
+  inset: 0;
+}
+.hero__stage--slideshow .hero__slide:nth-child(1) { animation-delay: -3s; }
+.hero__stage--slideshow .hero__slide:nth-child(2) { animation-delay:  2s; }
+.hero__stage--slideshow .hero__slide:nth-child(3) { animation-delay:  7s; }
+
+@keyframes hero-fade {
+  0%,    13.33% { opacity: 0; }
+  20%,   46.67% { opacity: 1; }
+  53.33%, 100%  { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__stage--slideshow .hero__slide { animation: none; }
+  .hero__stage--slideshow .hero__slide:nth-child(2),
+  .hero__stage--slideshow .hero__slide:nth-child(3) { display: none; }
 }
 
 /* App Store badge placeholder — styled chip, no real linking. */
@@ -268,6 +301,9 @@ section { padding: var(--space-xxl) 0; }
 }
 
 .gallery__item img { width: 100%; }
+.gallery__item--card img {
+  border-radius: var(--radius-lg);
+}
 .gallery__caption {
   margin-top: var(--space-md);
   text-align: center;
@@ -429,27 +465,4 @@ ul.app-info {
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
   border: 0;
-}
-
-/* -------------------------------------------------------------------------
-   6. Dark mode — flips colour tokens; structural rules above stay put.
-   ------------------------------------------------------------------------- */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --ink:            #f8f2e8;
-    --ink-secondary:  #b3ada3;
-    --accent:         #f0b05c;
-    --accent-soft:    #4d3821;
-    --bg:             #131110;
-    --surface:        #211d1a;
-    --hairline:       #332e29;
-    --status-good:    #80c78c;
-    --status-warn:    #f5b557;
-    --status-bad:     #eb7d7d;
-
-    --shadow-card:   0 2px 8px rgba(0, 0, 0, 0.35);
-    --shadow-device: 0 12px 32px rgba(0, 0, 0, 0.5);
-  }
-
-  .hero__cta { color: #1b1410; }
 }

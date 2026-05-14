@@ -1,0 +1,15 @@
+{
+  "scripts": {
+    "setup": [
+      "herd link tippletally",
+      "herd secure tippletally"
+    ],
+    "archive": [
+      "herd unsecure tippletally",
+      "herd unlink tippletally"
+    ]
+  },
+  "preview": {
+    "url": "https://tippletally.test"
+  }
+}
